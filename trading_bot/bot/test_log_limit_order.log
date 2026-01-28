@@ -1,2 +1,0 @@
-2026-01-28 12:05:00,000 INFO bot.client: Placing order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 50000, 'timeInForce': 'GTC'}
-2026-01-28 12:05:00,500 INFO bot.client: Order response: {'orderId': 987654321, 'status': 'NEW', 'executedQty': '0.000', 'avgPrice': None}
