@@ -1,0 +1,2 @@
+2026-01-28 12:00:00,000 INFO bot.client: Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-01-28 12:00:00,500 INFO bot.client: Order response: {'orderId': 123456789, 'status': 'FILLED', 'executedQty': '0.001', 'avgPrice': '40000.00'}
